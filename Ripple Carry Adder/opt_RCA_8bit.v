@@ -34,5 +34,5 @@ module opt_RCA(
     full_adder FA0(.a(a[i]),.b(b[i]),.Cin(c[i]),.s(s[i]),.Cout(c[i+1]));
     end
     endgenerate
-    assign Cout=c[7];
+    assign Cout=c[8];
 endmodule
