@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 
-// Engineer: 
+// Engineer:Mojassim Ahmad 
 // 
 // Create Date: 13.12.2026 01:48:52
 // Design Name: 
@@ -9,8 +9,8 @@
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
-// Description: 
-// 
+// Description:This a carry select adder in this at every bit we have two results which is later obtained by Mux.
+// This is an experimental adder where selection happens at each bit.
 // Dependencies: 
 // 
 // Revision:
